@@ -1,0 +1,16 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+alembic
+jinja2
+python-multipart
+python-dotenv
+pydantic
+pwdlib[argon2]
+itsdangerous
+pillow
+email-validator
+pytest
+httpx
