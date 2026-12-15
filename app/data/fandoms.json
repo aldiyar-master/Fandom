@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "FNAF",
+        "category": "Games",
+        "members": 120
+    },
+    {
+        "id": 2,
+        "name": "Minecraft",
+        "category": "Games",
+        "members": 95
+    },
+    {
+        "id": 3,
+        "name": "Marvel",
+        "category": "Movies",
+        "members": 80
+    },
+    {
+        "id": 4,
+        "name": "Harry Potter",
+        "category": "Books",
+        "members": 65
+    },
+    {
+        "id": 5,
+        "name": "Roblox",
+        "category": "Games",
+        "members": 0
+    },
+    {
+        "id": 6,
+        "name": "Rick and Morty",
+        "category": "Series",
+        "members": 0
+    },
+    {
+        "id": 7,
+        "name": "Undertale",
+        "category": "Games",
+        "members": 0
+    },
+    {
+        "id": 8,
+        "name": "Terraria",
+        "category": "Games",
+        "members": 0
+    },
+    {
+        "id": 9,
+        "name": "Death Note",
+        "category": "Anime",
+        "members": 0
+    }
+]
