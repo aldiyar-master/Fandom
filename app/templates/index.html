@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Fandom — найди своё сообщество</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<script src="/static/js/site.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" aria-label="Fandom, главная"><span class="logo-mark">F<span>.</span></span> FANDOM<span class="brand-dot">.</span></a>
+  <form id="global-search" class="searchbox"><span aria-hidden="true">⌕</span><input name="q" type="search" placeholder="Поиск фандомов..." aria-label="Поиск фандомов"><button type="submit" class="search-submit">Найти</button></form>
+  <div id="account-nav" class="account-nav"><a class="quiet" href="/login">Войти</a><a class="button primary" href="/register">Создать аккаунт</a></div>
+</header>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="side-label">ПРОСТРАНСТВО</div>
+    <nav class="side-nav" aria-label="Главная навигация">
+      <a href="/" data-nav="all" class="nav-item selected"><span class="nav-icon">◈</span>Обзор</a>
+      <a href="/?category=Games" data-nav="Games" class="nav-item"><span class="nav-icon">⌘</span>Игры</a>
+      <a href="/?category=Movies" data-nav="Movies" class="nav-item"><span class="nav-icon">▷</span>Кино</a>
+      <a href="/?category=Anime" data-nav="Anime" class="nav-item"><span class="nav-icon">✦</span>Аниме</a>
+      <a href="/?category=Books" data-nav="Books" class="nav-item"><span class="nav-icon">▤</span>Книги</a>
+      <a href="/?category=Series" data-nav="Series" class="nav-item"><span class="nav-icon">▣</span>Сериалы</a>
+    </nav>
+    <div class="side-label community-label">СООБЩЕСТВА</div>
+    <div id="side-communities" class="side-communities"></div>
+    <div class="side-bottom">
+      <nav class="side-nav">
+        <a class="nav-item" href="/profile"><span class="nav-icon">◉</span>Мой профиль</a>
+        <a id="moderation-link" class="nav-item" href="/moderation" hidden><span class="nav-icon">⚑</span>Модерация</a>
+        <a class="nav-item" href="/docs" target="_blank" rel="noopener"><span class="nav-icon">⌑</span>API / Swagger</a>
+      </nav>
+      <div class="side-footer">Fandom · учебный проект <span>v1.8</span></div>
+    </div>
+  </aside>
+  <main id="main" class="main" aria-live="polite"><div class="loading">Загружаем сообщества…</div></main>
+</div>
+<div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>

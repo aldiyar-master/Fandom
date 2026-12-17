@@ -1,56 +1,625 @@
 [
-    {
-        "id": 1,
-        "name": "FNAF",
-        "category": "Games",
-        "members": 120
-    },
-    {
-        "id": 2,
-        "name": "Minecraft",
-        "category": "Games",
-        "members": 95
-    },
-    {
-        "id": 3,
-        "name": "Marvel",
-        "category": "Movies",
-        "members": 80
-    },
-    {
-        "id": 4,
-        "name": "Harry Potter",
-        "category": "Books",
-        "members": 65
-    },
-    {
-        "id": 5,
-        "name": "Roblox",
-        "category": "Games",
-        "members": 0
-    },
-    {
-        "id": 6,
-        "name": "Rick and Morty",
-        "category": "Series",
-        "members": 0
-    },
-    {
-        "id": 7,
-        "name": "Undertale",
-        "category": "Games",
-        "members": 0
-    },
-    {
-        "id": 8,
-        "name": "Terraria",
-        "category": "Games",
-        "members": 0
-    },
-    {
-        "id": 9,
-        "name": "Death Note",
-        "category": "Anime",
-        "members": 0
-    }
+  {
+    "id": 1,
+    "name": "FNAF",
+    "category": "Games",
+    "members": 120,
+    "description": "Тайны пиццерии, аниматроники, теории и фанатское творчество."
+  },
+  {
+    "id": 2,
+    "name": "Minecraft",
+    "category": "Games",
+    "members": 95,
+    "description": "Строй невероятные миры, делись постройками, модами и приключениями."
+  },
+  {
+    "id": 3,
+    "name": "Marvel",
+    "category": "Movies",
+    "members": 80,
+    "description": "Супергерои, киновселенная Marvel, комиксы и фанатские теории."
+  },
+  {
+    "id": 4,
+    "name": "Harry Potter",
+    "category": "Books",
+    "members": 65,
+    "description": "Магия Хогвартса, волшебные истории и обсуждения любимых героев."
+  },
+  {
+    "id": 5,
+    "name": "Roblox",
+    "category": "Games",
+    "members": 0,
+    "description": "Миры игроков, оригинальные игры и идеи для новых приключений."
+  },
+  {
+    "id": 6,
+    "name": "Rick and Morty",
+    "category": "Series",
+    "members": 0,
+    "description": "Безумная наука, альтернативные вселенные и юмор мультсериала."
+  },
+  {
+    "id": 7,
+    "name": "Undertale",
+    "category": "Games",
+    "members": 0,
+    "description": "Подземный мир, музыка и выбор, который меняет всё."
+  },
+  {
+    "id": 8,
+    "name": "Terraria",
+    "category": "Games",
+    "members": 0,
+    "description": "Исследуй пещеры, сражайся с боссами и делись постройками."
+  },
+  {
+    "id": 9,
+    "name": "Death Note",
+    "category": "Anime",
+    "members": 0,
+    "description": "Детективные загадки, противостояние интеллектов и моральные дилеммы."
+  },
+  {
+    "id": 10,
+    "name": "GTA V",
+    "category": "Games",
+    "members": 0,
+    "description": "Лос-Сантос, открытый мир, миссии и истории игроков."
+  },
+  {
+    "id": 11,
+    "name": "Red Dead Redemption 2",
+    "category": "Games",
+    "members": 0,
+    "description": "Дикий Запад, приключения банды и незабываемые персонажи."
+  },
+  {
+    "id": 12,
+    "name": "Hollow Knight",
+    "category": "Games",
+    "members": 0,
+    "description": "Халлоунест, тайны подземного королевства и сложные испытания."
+  },
+  {
+    "id": 13,
+    "name": "Elden Ring",
+    "category": "Games",
+    "members": 0,
+    "description": "Междуземье, боссы, билды и загадки большого мира."
+  },
+  {
+    "id": 14,
+    "name": "Cyberpunk 2077",
+    "category": "Games",
+    "members": 0,
+    "description": "Найт-Сити, технологии, выбор и неоновые приключения."
+  },
+  {
+    "id": 15,
+    "name": "Garry's Mod",
+    "category": "Games",
+    "members": 0,
+    "description": "Песочница, физика, модификации и творчество сообщества."
+  },
+  {
+    "id": 16,
+    "name": "Portal 2",
+    "category": "Games",
+    "members": 0,
+    "description": "Порталы, головоломки и лаборатории Aperture Science."
+  },
+  {
+    "id": 17,
+    "name": "The Witcher 3",
+    "category": "Games",
+    "members": 0,
+    "description": "Приключения Геральта, чудовища и судьбы жителей Континента."
+  },
+  {
+    "id": 18,
+    "name": "Hades",
+    "category": "Games",
+    "members": 0,
+    "description": "Мифология, динамичные сражения и побеги из подземного мира."
+  },
+  {
+    "id": 19,
+    "name": "Stardew Valley",
+    "category": "Games",
+    "members": 0,
+    "description": "Фермерская жизнь, рыбалка, друзья и уютные истории."
+  },
+  {
+    "id": 20,
+    "name": "Bendy and the Ink Machine",
+    "category": "Games",
+    "members": 0,
+    "description": "Тайны мультстудии, чернильный мир и хоррор-теории."
+  },
+  {
+    "id": 21,
+    "name": "DOOM Eternal",
+    "category": "Games",
+    "members": 0,
+    "description": "Скоростные сражения, саундтрек и испытания Палача Рока."
+  },
+  {
+    "id": 22,
+    "name": "Counter-Strike 2",
+    "category": "Games",
+    "members": 0,
+    "description": "Командные матчи, карты, тактика и киберспорт."
+  },
+  {
+    "id": 23,
+    "name": "Star Wars",
+    "category": "Movies",
+    "members": 0,
+    "description": "Джедаи, ситхи, галактика и истории далёкого космоса."
+  },
+  {
+    "id": 24,
+    "name": "The Dark Knight",
+    "category": "Movies",
+    "members": 0,
+    "description": "Готэм, Бэтмен и неоднозначные решения героев."
+  },
+  {
+    "id": 25,
+    "name": "The Lord of the Rings",
+    "category": "Movies",
+    "members": 0,
+    "description": "Средиземье, кольцо, путешествия и эпические битвы."
+  },
+  {
+    "id": 26,
+    "name": "Interstellar",
+    "category": "Movies",
+    "members": 0,
+    "description": "Космос, время, судьба человечества и научная фантастика."
+  },
+  {
+    "id": 27,
+    "name": "Inception",
+    "category": "Movies",
+    "members": 0,
+    "description": "Многоуровневые сны, память и загадки реальности."
+  },
+  {
+    "id": 28,
+    "name": "The Matrix",
+    "category": "Movies",
+    "members": 0,
+    "description": "Виртуальная реальность, свобода выбора и легендарная фантастика."
+  },
+  {
+    "id": 29,
+    "name": "Avatar",
+    "category": "Movies",
+    "members": 0,
+    "description": "Пандора, народ На'ви и мир далёкой планеты."
+  },
+  {
+    "id": 30,
+    "name": "Pirates of the Caribbean",
+    "category": "Movies",
+    "members": 0,
+    "description": "Морские приключения, проклятия и Джек Воробей."
+  },
+  {
+    "id": 31,
+    "name": "Jurassic Park",
+    "category": "Movies",
+    "members": 0,
+    "description": "Динозавры, наука и приключения в опасном парке."
+  },
+  {
+    "id": 32,
+    "name": "Transformers",
+    "category": "Movies",
+    "members": 0,
+    "description": "Автоботы, десептиконы и масштабные сражения роботов."
+  },
+  {
+    "id": 33,
+    "name": "The Incredibles",
+    "category": "Movies",
+    "members": 0,
+    "description": "Семья супергероев, Синдром и необычные миссии."
+  },
+  {
+    "id": 34,
+    "name": "Spider-Man: Across the Spider-Verse",
+    "category": "Movies",
+    "members": 0,
+    "description": "Майлз Моралес, мультивселенная и потрясающая анимация."
+  },
+  {
+    "id": 35,
+    "name": "Dune: Part One",
+    "category": "Movies",
+    "members": 0,
+    "description": "Арракис, великие дома и борьба за пряность."
+  },
+  {
+    "id": 36,
+    "name": "John Wick",
+    "category": "Movies",
+    "members": 0,
+    "description": "Кинематография, хореография экшена и тайное общество."
+  },
+  {
+    "id": 37,
+    "name": "The Hunger Games",
+    "category": "Movies",
+    "members": 0,
+    "description": "Панем, сопротивление и непростые решения Китнисс."
+  },
+  {
+    "id": 38,
+    "name": "Back to the Future",
+    "category": "Movies",
+    "members": 0,
+    "description": "Путешествия во времени, изобретения и культовые приключения."
+  },
+  {
+    "id": 39,
+    "name": "The Conjuring",
+    "category": "Movies",
+    "members": 0,
+    "description": "Мистические расследования и атмосфера сверхъестественного хоррора."
+  },
+  {
+    "id": 40,
+    "name": "Demon Slayer",
+    "category": "Anime",
+    "members": 0,
+    "description": "Тандзиро, охотники на демонов, дыхания и фанатские арты."
+  },
+  {
+    "id": 41,
+    "name": "Jujutsu Kaisen",
+    "category": "Anime",
+    "members": 0,
+    "description": "Проклятия, маги, Годжо и обсуждение невероятных техник."
+  },
+  {
+    "id": 42,
+    "name": "Attack on Titan",
+    "category": "Anime",
+    "members": 0,
+    "description": "Титаны, тайны мира за стенами и судьбы героев."
+  },
+  {
+    "id": 43,
+    "name": "Naruto",
+    "category": "Anime",
+    "members": 0,
+    "description": "Ниндзя, деревни, техники и путь к мечте."
+  },
+  {
+    "id": 44,
+    "name": "One Piece",
+    "category": "Anime",
+    "members": 0,
+    "description": "Пиратские команды, загадочные острова и великое сокровище."
+  },
+  {
+    "id": 45,
+    "name": "Dragon Ball",
+    "category": "Anime",
+    "members": 0,
+    "description": "Боевые искусства, трансформации и приключения Гоку."
+  },
+  {
+    "id": 46,
+    "name": "Bleach",
+    "category": "Anime",
+    "members": 0,
+    "description": "Проводники душ, духовный мир и захватывающие сражения."
+  },
+  {
+    "id": 47,
+    "name": "One-Punch Man",
+    "category": "Anime",
+    "members": 0,
+    "description": "Сайтама, герои, монстры и юмор супергеройских историй."
+  },
+  {
+    "id": 48,
+    "name": "JoJo's Bizarre Adventure",
+    "category": "Anime",
+    "members": 0,
+    "description": "Необычные приключения, стенды, музыка и мемы."
+  },
+  {
+    "id": 49,
+    "name": "Chainsaw Man",
+    "category": "Anime",
+    "members": 0,
+    "description": "Охотники на демонов, мрачная атмосфера и непредсказуемые герои."
+  },
+  {
+    "id": 50,
+    "name": "My Hero Academia",
+    "category": "Anime",
+    "members": 0,
+    "description": "Причуды, герои, академия и путь к мечте."
+  },
+  {
+    "id": 51,
+    "name": "Hunter × Hunter",
+    "category": "Anime",
+    "members": 0,
+    "description": "Испытания охотников, Нэн и путешествия друзей."
+  },
+  {
+    "id": 52,
+    "name": "Fullmetal Alchemist: Brotherhood",
+    "category": "Anime",
+    "members": 0,
+    "description": "Алхимия, братья Элрики и цена человеческих решений."
+  },
+  {
+    "id": 53,
+    "name": "Tokyo Ghoul",
+    "category": "Anime",
+    "members": 0,
+    "description": "Тёмный Токио, гули и конфликт двух миров."
+  },
+  {
+    "id": 54,
+    "name": "Solo Leveling",
+    "category": "Anime",
+    "members": 0,
+    "description": "Подземелья, охотники и путь Джин-У к новой силе."
+  },
+  {
+    "id": 55,
+    "name": "Spy × Family",
+    "category": "Anime",
+    "members": 0,
+    "description": "Шпионы, секреты, семейные приключения и юмор."
+  },
+  {
+    "id": 56,
+    "name": "Neon Genesis Evangelion",
+    "category": "Anime",
+    "members": 0,
+    "description": "Меха, психологические темы и загадки Токио-3."
+  },
+  {
+    "id": 57,
+    "name": "The Hobbit",
+    "category": "Books",
+    "members": 0,
+    "description": "Путешествие Бильбо, гномы, драконы и фантастический мир."
+  },
+  {
+    "id": 58,
+    "name": "The Chronicles of Narnia",
+    "category": "Books",
+    "members": 0,
+    "description": "Волшебная Нарния, Аслан и приключения детей."
+  },
+  {
+    "id": 59,
+    "name": "Percy Jackson",
+    "category": "Books",
+    "members": 0,
+    "description": "Греческая мифология, полубоги и лагерь героев."
+  },
+  {
+    "id": 60,
+    "name": "The Witcher (books)",
+    "category": "Books",
+    "members": 0,
+    "description": "Книжные истории о ведьмаке, магии и выборе."
+  },
+  {
+    "id": 61,
+    "name": "The Hunger Games (books)",
+    "category": "Books",
+    "members": 0,
+    "description": "Антиутопия Панема и обсуждение оригинальных романов."
+  },
+  {
+    "id": 62,
+    "name": "1984",
+    "category": "Books",
+    "members": 0,
+    "description": "Антиутопия Оруэлла, свобода, контроль и язык."
+  },
+  {
+    "id": 63,
+    "name": "Dune (books)",
+    "category": "Books",
+    "members": 0,
+    "description": "Литературная вселенная Арракиса, политика и экология."
+  },
+  {
+    "id": 64,
+    "name": "The Maze Runner",
+    "category": "Books",
+    "members": 0,
+    "description": "Таинственный лабиринт, выживание и дружба."
+  },
+  {
+    "id": 65,
+    "name": "The Little Prince",
+    "category": "Books",
+    "members": 0,
+    "description": "Маленький принц, философские притчи и красота дружбы."
+  },
+  {
+    "id": 66,
+    "name": "Sherlock Holmes",
+    "category": "Books",
+    "members": 0,
+    "description": "Загадки, дедукция и истории знаменитого сыщика."
+  },
+  {
+    "id": 67,
+    "name": "The Great Gatsby",
+    "category": "Books",
+    "members": 0,
+    "description": "Эпоха джаза, мечты, отношения и социальные противоречия."
+  },
+  {
+    "id": 68,
+    "name": "Dracula",
+    "category": "Books",
+    "members": 0,
+    "description": "Готическая литература, вампиры и истоки легенды."
+  },
+  {
+    "id": 69,
+    "name": "Frankenstein",
+    "category": "Books",
+    "members": 0,
+    "description": "Наука, ответственность, одиночество и классическая готика."
+  },
+  {
+    "id": 70,
+    "name": "The Shining",
+    "category": "Books",
+    "members": 0,
+    "description": "Отель «Оверлук», психологический хоррор и тайны романа."
+  },
+  {
+    "id": 71,
+    "name": "The Book Thief",
+    "category": "Books",
+    "members": 0,
+    "description": "История девочки, литературы и человеческой доброты во время войны."
+  },
+  {
+    "id": 72,
+    "name": "A Song of Ice and Fire",
+    "category": "Books",
+    "members": 0,
+    "description": "Политика Вестероса, семьи и книжные теории."
+  },
+  {
+    "id": 73,
+    "name": "The Hitchhiker's Guide to the Galaxy",
+    "category": "Books",
+    "members": 0,
+    "description": "Космический абсурд, британский юмор и ответы на большие вопросы."
+  },
+  {
+    "id": 74,
+    "name": "Breaking Bad",
+    "category": "Series",
+    "members": 0,
+    "description": "История Уолтера Уайта, моральные выборы и последствия."
+  },
+  {
+    "id": 75,
+    "name": "Better Call Saul",
+    "category": "Series",
+    "members": 0,
+    "description": "Право, амбиции, характеры и история Джимми Макгилла."
+  },
+  {
+    "id": 76,
+    "name": "Stranger Things",
+    "category": "Series",
+    "members": 0,
+    "description": "Хоукинс, Изнанка, дружба и загадки 1980-х."
+  },
+  {
+    "id": 77,
+    "name": "The Last of Us",
+    "category": "Series",
+    "members": 0,
+    "description": "Постапокалипсис, путешествия Джоэла и Элли."
+  },
+  {
+    "id": 78,
+    "name": "Game of Thrones",
+    "category": "Series",
+    "members": 0,
+    "description": "Вестерос, борьба за власть и судьбы великих домов."
+  },
+  {
+    "id": 79,
+    "name": "House of the Dragon",
+    "category": "Series",
+    "members": 0,
+    "description": "Таргариены, драконы и история династии."
+  },
+  {
+    "id": 80,
+    "name": "Sherlock",
+    "category": "Series",
+    "members": 0,
+    "description": "Современный Лондон, дедукция и загадочные расследования."
+  },
+  {
+    "id": 81,
+    "name": "The Boys",
+    "category": "Series",
+    "members": 0,
+    "description": "Сатира на супергероев, власть и индустрию знаменитостей."
+  },
+  {
+    "id": 82,
+    "name": "The Walking Dead",
+    "category": "Series",
+    "members": 0,
+    "description": "Выживание, сообщества и непростые решения в мире зомби."
+  },
+  {
+    "id": 83,
+    "name": "Wednesday",
+    "category": "Series",
+    "members": 0,
+    "description": "Невермор, загадки, готическая атмосфера и Уэнсдей Аддамс."
+  },
+  {
+    "id": 84,
+    "name": "Loki",
+    "category": "Series",
+    "members": 0,
+    "description": "Варианты реальности, TVA и приключения бога хитрости."
+  },
+  {
+    "id": 85,
+    "name": "Arcane",
+    "category": "Series",
+    "members": 0,
+    "description": "Пилтовер, Заун, сёстры и великолепная анимация."
+  },
+  {
+    "id": 86,
+    "name": "Avatar: The Last Airbender",
+    "category": "Series",
+    "members": 0,
+    "description": "Четыре стихии, Аанг, друзья и гармония."
+  },
+  {
+    "id": 87,
+    "name": "Hazbin Hotel",
+    "category": "Series",
+    "members": 0,
+    "description": "Мюзикл, отель Чарли, необычные герои и фанатские арты."
+  },
+  {
+    "id": 88,
+    "name": "The Amazing Digital Circus",
+    "category": "Series",
+    "members": 0,
+    "description": "Цифровой цирк, приключения и загадки виртуального мира."
+  },
+  {
+    "id": 89,
+    "name": "Invincible",
+    "category": "Series",
+    "members": 0,
+    "description": "История Марка Грейсона, супергерои и последствия их решений."
+  }
 ]

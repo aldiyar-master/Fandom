@@ -1,39 +1,38 @@
+"""Подключение к PostgreSQL. Все запросы — обычный SQL и параметры %s."""
 import os
 from pathlib import Path
-
 from dotenv import load_dotenv
-from sqlalchemy import create_engine, URL, text
-from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
-load_dotenv(Path(__file__).resolve().parent.parent / ".env")
-
-DATABASE_URL = URL.create(
-    drivername="postgresql+psycopg",
-    username=os.getenv("DB_USER"),
-    password=os.getenv("DB_PASSWORD"),
-    host=os.getenv("DB_HOST"),
-    port=int(os.getenv("DB_PORT", "5432")),
-    database=os.getenv("DB_NAME")
-)
-
-engine = create_engine(DATABASE_URL, pool_pre_ping=True)
-SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
+ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
 
 
-class Base(DeclarativeBase):
-    pass
+def connect():
+    import psycopg
+    from psycopg.rows import dict_row
+    return psycopg.connect(
+        host=os.getenv("DB_HOST", "localhost"),
+        port=int(os.getenv("DB_PORT", "5432")),
+        dbname=os.getenv("DB_NAME", "Fandom"),
+        user=os.getenv("DB_USER", "postgres"),
+        password=os.getenv("DB_PASSWORD", ""),
+        connect_timeout=5, row_factory=dict_row,
+    )
 
 
 def get_db():
-    db = SessionLocal()
-    try:
+    with connect() as db:
         yield db
-    finally:
-        db.close()
+
+
+def one(db, query, params=()):
+    return db.execute(query, params).fetchone()
+
+
+def many(db, query, params=()):
+    return db.execute(query, params).fetchall()
 
 
 if __name__ == "__main__":
-    with engine.connect() as connection:
-        result = connection.execute(text("SELECT current_database(), current_user"))
-        print("PostgreSQL connected successfully!")
-        print(result.fetchone())
+    with connect() as db:
+        print(one(db, "SELECT current_database() AS database, current_user AS username"))

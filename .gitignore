@@ -3,3 +3,7 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+app/uploads/artworks/*
+!app/uploads/artworks/.gitkeep
+
+app/uploads/demo_artworks/

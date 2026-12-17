@@ -1,5 +1,5 @@
-import json
 import csv
+import json
 from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
@@ -8,28 +8,21 @@ CSV_FILE = DATA_DIR / "fandoms.csv"
 
 
 def load_fandoms():
-    with open(JSON_FILE, "r", encoding="utf-8") as file:
-        return json.load(file)
+    return json.loads(JSON_FILE.read_text(encoding="utf-8"))
 
 
 def save_fandoms(fandoms):
-    with open(JSON_FILE, "w", encoding="utf-8") as file:
-        json.dump(fandoms, file, ensure_ascii=False, indent=4)
+    JSON_FILE.write_text(json.dumps(fandoms, ensure_ascii=False, indent=4), encoding="utf-8")
 
 
 def export_csv(fandoms):
-    with open(CSV_FILE, "w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=["id", "name", "category", "members"])
+    with CSV_FILE.open("w", encoding="utf-8", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=["id","name","category","members","description"], extrasaction="ignore")
         writer.writeheader()
         writer.writerows(fandoms)
 
 
 def load_csv():
-    fandoms = []
-    with open(CSV_FILE, "r", encoding="utf-8", newline="") as file:
-        for row in csv.DictReader(file):
-            fandoms.append({
-                "id": int(row["id"]), "name": row["name"],
-                "category": row["category"], "members": int(row["members"])
-            })
-    return fandoms
+    with CSV_FILE.open(encoding="utf-8", newline="") as file:
+        return [{"name": r["name"], "category": r["category"], "members": int(r["members"]),
+                 "description": r.get("description") or None} for r in csv.DictReader(file)]
